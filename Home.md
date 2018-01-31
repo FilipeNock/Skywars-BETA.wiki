@@ -1,1 +1,1 @@
-Welcome to the Skywars-BETA wiki!
+![](https://i.imgur.com/zmw4vJ5.png)
